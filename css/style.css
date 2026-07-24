@@ -230,6 +230,11 @@ img { max-width: 100%; display: block; }
   display: flex;
   flex-direction: column;
 }
+.stat-number-row {
+  display: flex;
+  align-items: baseline;
+  gap: 2px;
+}
 .stat-num {
   font-family: var(--font-head);
   font-size: 34px;
