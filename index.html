@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Steven Jed Jaspeo — Web Developer</title>
+<meta name="description" content="Steven Jed Jaspeo — Web Developer specializing in WordPress, performance optimization, and web automation.">
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%23070707%22/><text x=%2250%22 y=%2266%22 font-size=%2250%22 fill=%22%23C9F31D%22 font-family=%22sans-serif%22 font-weight=%22bold%22 text-anchor=%22middle%22>SJ</text></svg>">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=DM+Sans:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- ===== HEADER ===== -->
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <a href="#home" class="logo">Steven<span class="accent">.</span></a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#experience" class="nav-link">Experience</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#work" class="nav-link">Work</a>
+      <a href="#education" class="nav-link">Education</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <a href="assets/JaspeoSteven-Resume.pdf" download class="btn btn-primary btn-small header-cta">
+      <i class="fa-solid fa-download"></i> Resume
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="home">
+  <div class="container hero-inner">
+    <div class="hero-text reveal">
+      <p class="eyebrow"><span class="dot"></span>Available for work</p>
+      <h1>Hi, I'm <span class="accent">Steven Jed Jaspeo</span><br>I build <span class="typed-role accent">Web Experiences</span></h1>
+      <p class="hero-desc">
+        A Web Developer based in Caloocan City, Philippines, with 3+ years of experience across
+        WordPress, Webflow, and Shopify — turning designs into fast, reliable, and SEO-strong websites,
+        and building internal tools that keep businesses running.
+      </p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn btn-primary">Get In Touch <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="assets/JaspeoSteven-Resume.pdf" download class="btn btn-outline">Download CV <i class="fa-solid fa-download"></i></a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num" data-count="3">0</span><span class="accent">+</span>
+          <span class="stat-label">Years of Experience</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-count="20">0</span><span class="accent">+</span>
+          <span class="stat-label">Tools &amp; Platforms</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-count="6">0</span>
+          <span class="stat-label">CMS / Page Builders</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual reveal">
+      <div class="hero-badge">
+        <div class="badge-glow"></div>
+        <div class="badge-ring">
+          <div class="badge-core">
+            <img src="assets/steven-photo.jpg" alt="Steven Jed Jaspeo" class="badge-photo">
+          </div>
+        </div>
+        <i class="fa-brands fa-wordpress orbit-icon icon-1" title="WordPress"></i>
+        <i class="fa-brands fa-node-js orbit-icon icon-2" title="Node.js"></i>
+        <i class="fa-brands fa-shopify orbit-icon icon-3" title="Shopify"></i>
+        <i class="fa-brands fa-figma orbit-icon icon-4" title="Figma"></i>
+        <i class="fa-brands fa-react orbit-icon icon-5" title="React"></i>
+        <i class="fa-solid fa-code orbit-icon icon-6" title="Code"></i>
+        <span class="badge-chip">Web Developer</span>
+      </div>
+    </div>
+  </div>
+  <div class="hero-marquee">
+    <div class="marquee-track">
+      <span>WordPress</span><span>•</span><span>Elementor</span><span>•</span><span>WPBakery</span><span>•</span>
+      <span>Webflow</span><span>•</span><span>Shopify</span><span>•</span><span>Node.js</span><span>•</span>
+      <span>n8n</span><span>•</span><span>Figma</span><span>•</span><span>SEO</span><span>•</span>
+      <span>WordPress</span><span>•</span><span>Elementor</span><span>•</span><span>WPBakery</span><span>•</span>
+      <span>Webflow</span><span>•</span><span>Shopify</span><span>•</span><span>Node.js</span><span>•</span>
+      <span>n8n</span><span>•</span><span>Figma</span><span>•</span><span>SEO</span><span>•</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="section" id="about">
+  <div class="container">
+    <p class="section-tag reveal">// About Me</p>
+    <h2 class="section-title reveal">Professional problem-solver for <span class="accent">digital products</span></h2>
+
+    <div class="about-grid">
+      <div class="about-copy reveal">
+        <p>
+          I'm a Web Developer currently at <strong>The Ortus Club</strong>, where I administer and maintain the
+          company's WordPress ecosystem, customize plugins to fit evolving business needs, and drive page-speed
+          and SEO optimization across multiple affiliated sites. I've architected new subsidiary sites in
+          Elementor, led a Migrate Guru site migration with zero data loss, and built an internal Node.js tool
+          deployed on Google Kubernetes Engine with PostgreSQL and Redis.
+        </p>
+        <p>
+          Before that, at <strong>iPhiTech IT and Digital Solutions Corporation</strong>, I built websites from
+          Figma mockups through WordPress, Webflow, and Shopify — collaborating with designers, PMs, and SMEs
+          along the way. I hold a BS in Information Technology from Our Lady of Fatima University, where I led
+          my capstone team in building a time-series forecasting system for fish production.
+        </p>
+
+        <ul class="about-facts">
+          <li><i class="fa-solid fa-location-dot"></i> Caloocan City, Philippines</li>
+          <li><i class="fa-solid fa-envelope"></i> <a href="mailto:stevenjedjaspeo@gmail.com">stevenjedjaspeo@gmail.com</a></li>
+          <li><i class="fa-solid fa-phone"></i> 0962 824 9280</li>
+          <li><i class="fa-solid fa-graduation-cap"></i> BSIT, Our Lady of Fatima University</li>
+        </ul>
+      </div>
+
+      <div class="about-cards reveal">
+        <div class="mini-card">
+          <i class="fa-solid fa-wand-magic-sparkles"></i>
+          <h4>Web Development</h4>
+          <p>WordPress, Webflow &amp; Shopify builds, from mockup to launch.</p>
+        </div>
+        <div class="mini-card">
+          <i class="fa-solid fa-gauge-high"></i>
+          <h4>Performance &amp; SEO</h4>
+          <p>Page-speed tuning and technical SEO that moves the needle.</p>
+        </div>
+        <div class="mini-card">
+          <i class="fa-solid fa-robot"></i>
+          <h4>Automation</h4>
+          <p>n8n workflows and AI-assisted content pipelines.</p>
+        </div>
+        <div class="mini-card">
+          <i class="fa-solid fa-server"></i>
+          <h4>Internal Tools</h4>
+          <p>Node.js services on GKE backed by PostgreSQL &amp; Redis.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== EXPERIENCE ===== -->
+<section class="section alt" id="experience">
+  <div class="container">
+    <p class="section-tag reveal">// Resume</p>
+    <h2 class="section-title reveal">Work <span class="accent">Experience</span></h2>
+
+    <div class="timeline">
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <span class="timeline-date">May 2024 — Present</span>
+          <h3>Web Developer</h3>
+          <p class="timeline-org">The Ortus Club</p>
+          <ul>
+            <li>Administered and maintained the company's WordPress website (WPBakery), ensuring platform stability, performance, and seamless functionality.</li>
+            <li>Customized and optimized WordPress plugins to align with evolving business requirements.</li>
+            <li>Spearheaded the migration of an affiliate company website using Migrate Guru, preserving data integrity and minimizing service disruption.</li>
+            <li>Drove page speed and performance optimization initiatives, strengthening SEO outcomes.</li>
+            <li>Architected a new subsidiary website using Elementor and Pro Elements with modern UI/UX and responsive design.</li>
+            <li>Redesigned an affiliated brand's website with Elementor, integrating parallax scrolling via Lenis.</li>
+            <li>Built and deployed an internal operations tool using Node.js on Google Kubernetes Engine (GKE), with PostgreSQL and Redis.</li>
+            <li>Leveraged Claude (AI) and n8n automation workflows to streamline content updates.</li>
+            <li>Maintained a Twilio-powered web-based dialer system for reliable communication operations.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <span class="timeline-date">April 2023 — May 2024</span>
+          <h3>Web Developer</h3>
+          <p class="timeline-org">iPhiTech IT and Digital Solutions Corporation</p>
+          <ul>
+            <li>Developed websites from scratch off Figma mockups through WordPress (Elementor, Oxygen, Divi, Avada).</li>
+            <li>Used custom post types to organize content by unique characteristics and purpose.</li>
+            <li>Built and customized sites in Webflow, leveraging its visual CMS and custom interactions/animations.</li>
+            <li>Customized Shopify themes with Liquid, CSS, and JavaScript; built custom sections/blocks.</li>
+            <li>Collaborated with developers, PL, SME, and PM across projects.</li>
+            <li>Used CRM tools including HubSpot, Mailchimp, and GoHighLevel (GHL).</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <span class="timeline-date">February 2023 — May 2023</span>
+          <h3>Web Developer — Internship</h3>
+          <p class="timeline-org">iPhiTech IT and Digital Solutions Corporation</p>
+          <ul>
+            <li>Trained in HTML, CSS, JavaScript, WordPress, Shopify, and Adobe Photoshop.</li>
+            <li>Performed QA for mobile responsiveness.</li>
+            <li>Contributed to site builds through HTML, WordPress (Elementor and Oxygen), and Shopify.</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== SKILLS ===== -->
+<section class="section" id="skills">
+  <div class="container">
+    <p class="section-tag reveal">// Skills</p>
+    <h2 class="section-title reveal">Tools &amp; <span class="accent">Technologies</span></h2>
+
+    <div class="skills-grid">
+      <div class="skill-cat reveal">
+        <div class="skill-cat-head"><i class="fa-brands fa-wordpress"></i><h4>Page Builders</h4></div>
+        <div class="tag-list">
+          <span class="tag">Elementor</span><span class="tag">WPBakery</span><span class="tag">Oxygen</span>
+          <span class="tag">Divi</span><span class="tag">Avada</span><span class="tag">Webflow</span>
+        </div>
+      </div>
+      <div class="skill-cat reveal">
+        <div class="skill-cat-head"><i class="fa-solid fa-code"></i><h4>Core Web</h4></div>
+        <div class="tag-list">
+          <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">PHP</span>
+          <span class="tag">JavaScript</span><span class="tag">jQuery</span>
+        </div>
+      </div>
+      <div class="skill-cat reveal">
+        <div class="skill-cat-head"><i class="fa-solid fa-bullhorn"></i><h4>Marketing &amp; CRM</h4></div>
+        <div class="tag-list">
+          <span class="tag">GoHighLevel</span><span class="tag">HubSpot</span>
+          <span class="tag">Semrush</span><span class="tag">Mailchimp</span>
+        </div>
+      </div>
+      <div class="skill-cat reveal">
+        <div class="skill-cat-head"><i class="fa-brands fa-node-js"></i><h4>Dev &amp; Automation</h4></div>
+        <div class="tag-list">
+          <span class="tag">Node.js</span><span class="tag">NPM</span><span class="tag">React.js</span>
+          <span class="tag">n8n</span><span class="tag">Figma</span><span class="tag">VS Code</span>
+        </div>
+      </div>
+      <div class="skill-cat reveal">
+        <div class="skill-cat-head"><i class="fa-brands fa-google"></i><h4>Analytics</h4></div>
+        <div class="tag-list">
+          <span class="tag">Google Analytics</span><span class="tag">Search Console</span><span class="tag">Tag Manager</span>
+        </div>
+      </div>
+      <div class="skill-cat reveal">
+        <div class="skill-cat-head"><i class="fa-solid fa-people-group"></i><h4>Ways of Working</h4></div>
+        <div class="tag-list">
+          <span class="tag">Troubleshooting</span><span class="tag">Problem Solving</span>
+          <span class="tag">Time Management</span><span class="tag">Team Collaboration</span>
+          <span class="tag">Self-Motivated</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== WORK / PROJECTS ===== -->
+<section class="section alt" id="work">
+  <div class="container">
+    <p class="section-tag reveal">// Featured Work</p>
+    <h2 class="section-title reveal">Selected <span class="accent">Projects</span></h2>
+
+    <div class="projects-grid">
+
+      <div class="project-card reveal">
+        <div class="project-icon"><i class="fa-solid fa-gauge-high"></i></div>
+        <h3>Platform Performance &amp; SEO Overhaul</h3>
+        <p>Ongoing stability, performance, and SEO work across The Ortus Club's WordPress ecosystem (WPBakery), plus custom plugin work for evolving business needs.</p>
+        <div class="tag-list"><span class="tag">WordPress</span><span class="tag">WPBakery</span><span class="tag">SEO</span></div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-icon"><i class="fa-solid fa-layer-group"></i></div>
+        <h3>Subsidiary Brand Website</h3>
+        <p>Architected and developed a new subsidiary site from the ground up using Elementor and Pro Elements, applying modern UI/UX and responsive design standards.</p>
+        <div class="tag-list"><span class="tag">Elementor</span><span class="tag">Pro Elements</span><span class="tag">UI/UX</span></div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-icon"><i class="fa-solid fa-water"></i></div>
+        <h3>Affiliate Brand Redesign</h3>
+        <p>Full redesign of an affiliated brand's website with Elementor, integrating parallax scrolling via Lenis for an immersive, modern user experience.</p>
+        <div class="tag-list"><span class="tag">Elementor</span><span class="tag">Lenis</span><span class="tag">Animation</span></div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-icon"><i class="fa-solid fa-arrows-turn-to-dots"></i></div>
+        <h3>Zero-Downtime Site Migration</h3>
+        <p>Spearheaded the migration of an affiliate company website using Migrate Guru, preserving data integrity and minimizing service disruption.</p>
+        <div class="tag-list"><span class="tag">Migrate Guru</span><span class="tag">WordPress</span></div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-icon"><i class="fa-solid fa-server"></i></div>
+        <h3>Internal Operations Tool</h3>
+        <p>Built and deployed a Node.js operations tool on Google Kubernetes Engine, using PostgreSQL for persistence and Redis for in-memory traffic handling.</p>
+        <div class="tag-list"><span class="tag">Node.js</span><span class="tag">GKE</span><span class="tag">PostgreSQL</span><span class="tag">Redis</span></div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-icon"><i class="fa-solid fa-robot"></i></div>
+        <h3>AI + Automation Content Workflow</h3>
+        <p>Leveraged Claude (AI) and n8n automation workflows to streamline content updates, cutting manual effort and turnaround time.</p>
+        <div class="tag-list"><span class="tag">Claude AI</span><span class="tag">n8n</span><span class="tag">Automation</span></div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-icon"><i class="fa-solid fa-phone-volume"></i></div>
+        <h3>Web-Based Dialer System</h3>
+        <p>Maintained and enhanced a Twilio-powered web-based dialer system, ensuring reliable communication operations and performance.</p>
+        <div class="tag-list"><span class="tag">Twilio</span><span class="tag">Web App</span></div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-icon"><i class="fa-solid fa-chart-line"></i></div>
+        <h3>Fish Production Forecasting System</h3>
+        <p>BSIT capstone project — main developer and programmer of a web-based forecasting system for fish production using time-series analysis algorithms.</p>
+        <div class="tag-list"><span class="tag">Time Series</span><span class="tag">Web App</span><span class="tag">Capstone</span></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== EDUCATION + AWARDS ===== -->
+<section class="section" id="education">
+  <div class="container edu-awards-grid">
+
+    <div>
+      <p class="section-tag reveal">// Education</p>
+      <h2 class="section-title reveal">Academic <span class="accent">Background</span></h2>
+
+      <div class="edu-list">
+        <div class="edu-item reveal">
+          <i class="fa-solid fa-graduation-cap"></i>
+          <div>
+            <h4>BS in Information Technology (BSIT)</h4>
+            <p class="edu-org">Our Lady of Fatima University · 2019 – 2023</p>
+            <p class="edu-note">Capstone: main developer/programmer of a web-based forecasting system for fish production using time-series analysis algorithms.</p>
+          </div>
+        </div>
+        <div class="edu-item reveal">
+          <i class="fa-solid fa-flask"></i>
+          <div>
+            <h4>Science, Technology, Engineering and Mathematics (STEM)</h4>
+            <p class="edu-org">Our Lady of Fatima University · 2017 – 2019</p>
+          </div>
+        </div>
+        <div class="edu-item reveal">
+          <i class="fa-solid fa-school"></i>
+          <div>
+            <h4>Secondary Education</h4>
+            <p class="edu-org">Manuel Luis Quezon High School (MLQHS) · 2013 – 2017</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <p class="section-tag reveal">// Recognition</p>
+      <h2 class="section-title reveal">Awards &amp; <span class="accent">Certifications</span></h2>
+
+      <ul class="awards-list">
+        <li class="reveal"><i class="fa-solid fa-trophy"></i> Dean's Lister, CHED Scholar</li>
+        <li class="reveal"><i class="fa-solid fa-certificate"></i> Certified in PC Assembly, Troubleshooting and Maintenance — Academic Subject</li>
+        <li class="reveal"><i class="fa-solid fa-award"></i> Excellence in Research Project Subject and Media and Information Technology Subject</li>
+        <li class="reveal"><i class="fa-solid fa-medal"></i> 2nd Place, Best Poster Presentation — Technology Cluster</li>
+        <li class="reveal"><i class="fa-solid fa-star"></i> The Jack of All-Trades Award, 2025</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="section alt" id="contact">
+  <div class="container">
+    <p class="section-tag reveal">// Contact</p>
+    <h2 class="section-title reveal">Let's talk about your <span class="accent">next project</span></h2>
+
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <div class="contact-card">
+          <i class="fa-solid fa-envelope"></i>
+          <div>
+            <span>Email</span>
+            <a href="mailto:stevenjedjaspeo@gmail.com">stevenjedjaspeo@gmail.com</a>
+          </div>
+        </div>
+        <div class="contact-card">
+          <i class="fa-solid fa-phone"></i>
+          <div>
+            <span>Phone</span>
+            <a href="tel:+639628249280">0962 824 9280</a>
+          </div>
+        </div>
+        <div class="contact-card">
+          <i class="fa-solid fa-location-dot"></i>
+          <div>
+            <span>Location</span>
+            <p>Caloocan City, Philippines</p>
+          </div>
+        </div>
+      </div>
+
+      <form class="contact-form reveal" id="contactForm">
+        <div class="form-row">
+          <input type="text" name="name" placeholder="Your Name" required>
+          <input type="email" name="email" placeholder="Your Email" required>
+        </div>
+        <input type="text" name="subject" placeholder="Subject" required>
+        <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn btn-primary">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+        <p class="form-note" id="formNote"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <a href="#home" class="logo">Steven<span class="accent">.</span></a>
+    <nav class="footer-links">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="footer-contact">
+      <a href="mailto:stevenjedjaspeo@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+      <a href="tel:+639628249280"><i class="fa-solid fa-phone"></i></a>
+    </div>
+  </div>
+  <p class="copyright">&copy; <span id="year"></span> Steven Jed Jaspeo. All rights reserved.</p>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<script src="js/script.js"></script>
+</body>
+</html>
